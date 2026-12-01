@@ -1,0 +1,231 @@
+/* ==========================================================================
+   Components — detection boxes, class chips, viewfinder
+   ========================================================================== */
+
+/* ---- Class mapping --------------------------------------------------------
+   Any element with a class modifier exposes --cls / --on to its children.   */
+
+.is-vision { --cls: var(--cls-vision); --on: var(--on-vision); }
+.is-video { --cls: var(--cls-video); --on: var(--on-video); }
+.is-pose { --cls: var(--cls-pose); --on: var(--on-pose); }
+.is-mlops { --cls: var(--cls-mlops); --on: var(--on-mlops); }
+.is-edge { --cls: var(--cls-edge); --on: var(--on-edge); }
+
+/* ---- Detection box ------------------------------------------------------- */
+
+.det {
+  position: relative;
+  display: inline-block;
+}
+
+.det-frame {
+  --corner: clamp(8px, 0.16em, 22px);
+  --tick: var(--stroke);
+  position: absolute;
+  inset: var(--det-inset, -0.06em -0.12em);
+  pointer-events: none;
+  border: var(--hairline) solid color-mix(in oklch, var(--cls) 50%, transparent);
+  background:
+    linear-gradient(var(--cls) 0 0) top left / var(--corner) var(--tick),
+    linear-gradient(var(--cls) 0 0) top left / var(--tick) var(--corner),
+    linear-gradient(var(--cls) 0 0) top right / var(--corner) var(--tick),
+    linear-gradient(var(--cls) 0 0) top right / var(--tick) var(--corner),
+    linear-gradient(var(--cls) 0 0) bottom left / var(--corner) var(--tick),
+    linear-gradient(var(--cls) 0 0) bottom left / var(--tick) var(--corner),
+    linear-gradient(var(--cls) 0 0) bottom right / var(--corner) var(--tick),
+    linear-gradient(var(--cls) 0 0) bottom right / var(--tick) var(--corner);
+  background-repeat: no-repeat;
+  background-origin: border-box;
+}
+
+.det-label {
+  position: absolute;
+  bottom: 100%;
+  left: -1px;
+  padding: 0.35em 0.55em 0.3em;
+  background: var(--cls);
+  color: var(--on);
+  font: 600 var(--text-xs) / 1 var(--font-mono);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.det-label b {
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+/* ---- Class chip (static tag) ----------------------------------------------- */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.35em 0.6em 0.3em;
+  background: var(--cls);
+  color: var(--on);
+  font: 600 var(--text-xs) / 1 var(--font-mono);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.chip--outline {
+  background: transparent;
+  color: var(--ink-soft);
+  border: var(--hairline) solid var(--rule-strong);
+  font-weight: 400;
+}
+
+.swatch {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  flex: none;
+  border: var(--stroke) solid var(--cls);
+}
+
+/* ---- Lock-on interaction: frame snaps onto its host -------------------------- */
+
+.lockable {
+  position: relative;
+}
+
+.lockable > .det-frame {
+  --det-inset: -1px;
+  --corner: 14px;
+  opacity: 0;
+  transform: scale(1.025);
+  transition: opacity var(--dur-fast) ease, transform var(--dur-med) var(--ease-snap);
+}
+
+.lockable:hover > .det-frame,
+.lockable:focus-within > .det-frame {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---- Viewfinder (hero figure) ---------------------------------------------- */
+
+.viewfinder {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Offset paper slab behind the feed (not the caption) for depth */
+.viewfinder::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 4 / 5; /* matches the SVG viewBox */
+  z-index: -1;
+  border: var(--hairline) solid var(--rule-strong);
+  background: repeating-linear-gradient(-45deg, transparent 0 7px, var(--grid-line) 7px 8px), var(--paper-sunk);
+  transform: translate(clamp(10px, 1.6vw, 22px), clamp(10px, 1.6vw, 22px));
+}
+
+.vf-screen {
+  width: 100%;
+  height: auto;
+  background: var(--feed);
+  outline: var(--hairline) solid var(--rule-strong);
+  box-shadow: 0 30px 60px -30px var(--shadow-ink);
+}
+
+.vf-caption {
+  margin-top: calc(var(--space-5) + clamp(10px, 1.6vw, 22px));
+  max-width: 44ch;
+  font-size: var(--text-xs);
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+
+/* SVG paint — classes so tokens (CSS variables) drive every color */
+.vf-bg { fill: var(--feed); }
+.vf-vignette-stop-0 { stop-color: var(--feed-2); }
+.vf-vignette-stop-1 { stop-color: var(--feed); }
+.vf-line { stroke: var(--feed-line); stroke-width: 1; fill: none; }
+.vf-hud { fill: var(--feed-ink-soft); font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; }
+.vf-rec { fill: var(--hud-vision); }
+
+.vf-limb { stroke-width: 4; stroke-linecap: round; fill: none; }
+.vf-limb--r { stroke: var(--hud-pose); }
+.vf-limb--l { stroke: var(--hud-mlops); }
+.vf-limb--c { stroke: var(--feed-ink-soft); }
+.vf-kp { fill: var(--feed); stroke: var(--feed-ink); stroke-width: 2.5; }
+
+.vf-hat { fill: var(--hud-video); }
+.vf-hat-brim { stroke: var(--hud-video); stroke-width: 4; stroke-linecap: round; }
+.vf-cone { fill: var(--hud-vision); }
+.vf-cone-band { fill: var(--feed-ink); }
+
+.vf-box { fill: none; stroke-width: 2; }
+.vf-box--pose { stroke: var(--hud-pose); }
+.vf-box--video { stroke: var(--hud-video); }
+.vf-box--vision { stroke: var(--hud-vision); }
+.vf-tag--pose { fill: var(--hud-pose); }
+.vf-tag--video { fill: var(--hud-video); }
+.vf-tag--vision { fill: var(--hud-vision); }
+.vf-tag-text { fill: var(--hud-on); font-family: var(--font-mono); font-size: 11.5px; font-weight: 600; }
+
+.vf-scan-stop-0 { stop-color: var(--hud-pose); stop-opacity: 0; }
+.vf-scan-stop-1 { stop-color: var(--hud-pose); stop-opacity: 0.14; }
+
+.vf-kp,
+.vf-box,
+.vf-tag {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.vf-scan {
+  transform: translateY(-80px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .vf-limb { animation: fade-in 600ms ease 900ms both; }
+  .vf-kp { animation: pop 420ms var(--ease-snap) both; }
+  .vf-kp--head { animation-delay: 300ms; }
+  .vf-kp--arm { animation-delay: 430ms; }
+  .vf-kp--hip { animation-delay: 560ms; }
+  .vf-kp--leg { animation-delay: 690ms; }
+
+  .vf-obj--person .vf-box { animation: lock-on 560ms var(--ease-snap) 1150ms both; }
+  .vf-obj--hat .vf-box { animation: lock-on 560ms var(--ease-snap) 1350ms both; }
+  .vf-obj--cone .vf-box { animation: lock-on 560ms var(--ease-snap) 1550ms both; }
+  .vf-obj--person .vf-tag { animation: wipe 360ms var(--ease-out-expo) 1500ms both; }
+  .vf-obj--hat .vf-tag { animation: wipe 360ms var(--ease-out-expo) 1700ms both; }
+  .vf-obj--cone .vf-tag { animation: wipe 360ms var(--ease-out-expo) 1900ms both; }
+
+  .vf-scan { animation: scan 6.5s linear 2.2s infinite; }
+  .vf-rec { animation: blink 1.6s steps(2, jump-none) infinite; }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: scale(0); }
+}
+
+@keyframes lock-on {
+  0% { opacity: 0; transform: scale(1.14); }
+  45% { opacity: 1; }
+  58% { opacity: 0.35; }
+  70% { opacity: 1; }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes wipe {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes scan {
+  from { transform: translateY(-80px); }
+  to { transform: translateY(520px); }
+}
+
+@keyframes blink {
+  50% { opacity: 0.15; }
+}

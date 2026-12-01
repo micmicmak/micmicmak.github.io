@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Michael Mak — Data Scientist · Computer Vision &amp; Machine Learning</title>
+  <meta name="description" content="Michael Mak (Mak Chun-wai) is a Hong Kong–based data scientist specializing in computer vision and machine learning: object detection, pose estimation, video understanding, MLOps and edge AI on NVIDIA Jetson.">
+  <link rel="canonical" href="https://micmicmak.github.io/">
+  <meta name="theme-color" content="#f7f3ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11141b" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Michael Mak — Data Scientist, Computer Vision & ML">
+  <meta property="og:description" content="Detection, pose estimation, video understanding and MLOps — from SOTA papers to production pipelines and NVIDIA Jetson edge devices.">
+  <meta property="og:url" content="https://micmicmak.github.io/">
+  <meta property="og:image" content="https://micmicmak.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Michael Mak — Data Scientist. A pose-estimation skeleton with detection boxes.">
+  <meta property="profile:first_name" content="Michael">
+  <meta property="profile:last_name" content="Mak">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=JetBrains+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Michael Mak",
+    "alternateName": "Mak Chun-wai",
+    "jobTitle": "Data Scientist",
+    "url": "https://micmicmak.github.io/",
+    "email": "mailto:mic.mmak95@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Hong Kong" },
+    "sameAs": ["https://www.linkedin.com/in/michael-cwmak/", "https://github.com/micmicmak"],
+    "knowsAbout": ["Computer vision", "Machine learning", "Object detection", "Pose estimation", "Video understanding", "MLOps", "Edge AI"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "The Hong Kong University of Science and Technology" },
+      { "@type": "CollegeOrUniversity", "name": "City University of Hong Kong" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#top" aria-label="Michael Mak — back to top">
+        <img class="brand-mark" src="assets/img/favicon.svg" alt="" width="20" height="20">
+        michael.mak
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul role="list">
+          <li><a href="#focus">Focus</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#toolkit">Toolkit</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="status-pill"><span class="status-dot" aria-hidden="true"></span>Open to roles · HK</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================================================================ HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="overline mono"><span>Data scientist</span><span>Computer vision</span><span>Hong Kong</span></p>
+
+          <h1 class="hero-name" id="hero-heading">
+            <span class="det is-vision">
+              <span class="hero-name-line">Michael</span>
+              <span class="hero-name-line">Mak</span>
+              <span class="det-frame" aria-hidden="true"><span class="det-label">data_scientist <b>0.99</b></span></span>
+            </span>
+          </h1>
+
+          <p class="hero-alias mono">Mak Chun-wai · MSc Big Data Technology, HKUST</p>
+
+          <p class="hero-lead">
+            I take <strong>state-of-the-art vision models</strong> from paper to pipeline — detecting logos for
+            <strong>1,000+ sports sponsors</strong>, understanding NBA game footage, and building real-time detection
+            and pose estimation on <strong>NVIDIA Jetson</strong> edge devices.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="mailto:mic.mmak95@gmail.com">Get in touch <span class="btn-arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/michael-cwmak/" rel="me noopener">LinkedIn</a>
+            <a class="btn btn--ghost" href="https://github.com/micmicmak" rel="me noopener">GitHub</a>
+          </div>
+        </div>
+
+        <figure class="viewfinder">
+          <svg class="vf-screen" viewBox="0 0 400 500" width="400" height="500" role="img" aria-labelledby="vf-title vf-desc">
+            <title id="vf-title">Illustration: a pose-estimation and object-detection overlay</title>
+            <desc id="vf-desc">A construction worker rendered as a 17-point pose skeleton, with detection boxes labelled person, hardhat and cone, as seen through an edge-camera viewfinder.</desc>
+            <defs>
+              <radialGradient id="vfVignette" cx="50%" cy="42%" r="70%">
+                <stop class="vf-vignette-stop-0" offset="0"/>
+                <stop class="vf-vignette-stop-1" offset="1"/>
+              </radialGradient>
+              <linearGradient id="vfScan" x1="0" y1="0" x2="0" y2="1">
+                <stop class="vf-scan-stop-0" offset="0"/>
+                <stop class="vf-scan-stop-1" offset="0.92"/>
+                <stop class="vf-scan-stop-0" offset="1"/>
+              </linearGradient>
+            </defs>
+
+            <rect width="400" height="500" fill="url(#vfVignette)"/>
+
+            <!-- scene: floor perspective + scaffolding -->
+            <path class="vf-line" d="M0 330H400M0 352H400M0 382H400M0 425H400M0 490H400
+                                     M125 330L-300 500M155 330L-100 500M179 330L60 500M200 330V500
+                                     M221 330L340 500M245 330L500 500M275 330L700 500"/>
+            <path class="vf-line" d="M312 70V330M352 70V330M392 70V330M312 110H400M312 190H400M312 270H400
+                                     M312 110L352 190M352 110L392 190M312 190L352 270M352 190L392 270"/>
+
+            <!-- skeleton -->
+            <path class="vf-limb vf-limb--c" d="M166 160L234 160L222 282L180 282Z"/>
+            <path class="vf-limb vf-limb--c" d="M185 110L193 105L200 112L207 105L215 110M185 110L166 160M215 110L234 160"/>
+            <path class="vf-limb vf-limb--r" d="M166 160L138 118L130 68M180 282L166 362L150 440"/>
+            <path class="vf-limb vf-limb--l" d="M234 160L258 214L266 266M222 282L238 360L250 442"/>
+
+            <!-- hard hat -->
+            <path class="vf-hat" d="M180 98Q180 71 200 70Q220 71 220 98Z"/>
+            <path class="vf-hat-brim" d="M174 98H226"/>
+
+            <!-- cone -->
+            <path class="vf-cone" d="M345 398L364 452H326Z"/>
+            <path class="vf-cone-band" d="M337.3 420H352.7L356.3 430H333.7Z"/>
+            <rect class="vf-cone" x="322" y="450" width="46" height="6"/>
+
+            <!-- keypoints (COCO-17) -->
+            <g>
+              <circle class="vf-kp vf-kp--head" cx="200" cy="112" r="4.5"/>
+              <circle class="vf-kp vf-kp--head" cx="193" cy="105" r="4"/>
+              <circle class="vf-kp vf-kp--head" cx="207" cy="105" r="4"/>
+              <circle class="vf-kp vf-kp--head" cx="185" cy="110" r="4"/>
+              <circle class="vf-kp vf-kp--head" cx="215" cy="110" r="4"/>
+              <circle class="vf-kp vf-kp--arm" cx="166" cy="160" r="5.5"/>
+              <circle class="vf-kp vf-kp--arm" cx="234" cy="160" r="5.5"/>
+              <circle class="vf-kp vf-kp--arm" cx="138" cy="118" r="5.5"/>
+              <circle class="vf-kp vf-kp--arm" cx="258" cy="214" r="5.5"/>
+              <circle class="vf-kp vf-kp--arm" cx="130" cy="68" r="5.5"/>
+              <circle class="vf-kp vf-kp--arm" cx="266" cy="266" r="5.5"/>
+              <circle class="vf-kp vf-kp--hip" cx="180" cy="282" r="5.5"/>
+              <circle class="vf-kp vf-kp--hip" cx="222" cy="282" r="5.5"/>
+              <circle class="vf-kp vf-kp--leg" cx="166" cy="362" r="5.5"/>
+              <circle class="vf-kp vf-kp--leg" cx="238" cy="360" r="5.5"/>
+              <circle class="vf-kp vf-kp--leg" cx="150" cy="440" r="5.5"/>
+              <circle class="vf-kp vf-kp--leg" cx="250" cy="442" r="5.5"/>
+            </g>
+
+            <!-- detections -->
+            <g class="vf-obj vf-obj--person">
+              <rect class="vf-box vf-box--pose" x="116" y="52" width="168" height="404"/>
+              <g class="vf-tag">
+                <rect class="vf-tag--pose" x="115" y="34" width="92" height="19"/>
+                <text class="vf-tag-text" x="122" y="47.5">person 0.97</text>
+              </g>
+            </g>
+            <g class="vf-obj vf-obj--hat">
+              <rect class="vf-box vf-box--video" x="172" y="64" width="56" height="38"/>
+              <g class="vf-tag">
+                <rect class="vf-tag--video" x="227" y="64" width="98" height="19"/>
+                <text class="vf-tag-text" x="234" y="77.5">hardhat 0.93</text>
+              </g>
+            </g>
+            <g class="vf-obj vf-obj--cone">
+              <rect class="vf-box vf-box--vision" x="319" y="392" width="52" height="66"/>
+              <g class="vf-tag">
+                <rect class="vf-tag--vision" x="318" y="374" width="76" height="19"/>
+                <text class="vf-tag-text" x="325" y="387.5">cone 0.88</text>
+              </g>
+            </g>
+
+            <rect class="vf-scan" x="0" y="0" width="400" height="80" fill="url(#vfScan)"/>
+
+            <!-- HUD -->
+            <circle class="vf-rec" cx="20" cy="20" r="4"/>
+            <text class="vf-hud" x="30" y="24">REC · CAM_01</text>
+            <text class="vf-hud" x="384" y="24" text-anchor="end">EDGE · JETSON</text>
+            <text class="vf-hud" x="16" y="488">det 3 · kpts 17</text>
+            <text class="vf-hud" x="384" y="488" text-anchor="end">REALTIME</text>
+          </svg>
+          <figcaption class="vf-caption mono">Fig. 01 — Object detection + pose estimation for construction-site safety, the kind of pipeline I run on NVIDIA Jetson.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========================================================== HIGHLIGHTS -->
+    <section class="stats" aria-label="Highlights">
+      <div class="container">
+        <ul class="stats-grid" role="list">
+          <li class="stat is-vision">
+            <p class="stat-value">1,000+</p>
+            <p class="stat-label"><span class="swatch" aria-hidden="true"></span>sports sponsors covered by the logo-detection system I built</p>
+          </li>
+          <li class="stat is-mlops">
+            <p class="stat-value">&gt;10%</p>
+            <p class="stat-label"><span class="swatch" aria-hidden="true"></span>data-quality lift from automated QA with XGBoost &amp; explainable AI</p>
+          </li>
+          <li class="stat is-video">
+            <p class="stat-value">NBA · WNBA</p>
+            <p class="stat-label"><span class="swatch" aria-hidden="true"></span>video understanding, action recognition &amp; jersey team classification</p>
+          </li>
+          <li class="stat is-pose">
+            <p class="stat-value">4</p>
+            <p class="stat-label"><span class="swatch" aria-hidden="true"></span>languages: Cantonese, English, Mandarin &amp; Vietnamese</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =============================================================== FOCUS -->
+    <section class="section" id="focus" aria-labelledby="focus-heading">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-index"><b>01</b> Focus</p>
+          <h2 class="section-title" id="focus-heading">Where I point the models.</h2>
+        </header>
+
+        <ul class="bento" role="list">
+          <li class="tile tile--detect lockable is-vision reveal">
+            <span class="det-frame" aria-hidden="true"></span>
+            <p><span class="chip">class: detection</span></p>
+            <h3 class="tile-title">Detection &amp; recognition</h3>
+            <p class="tile-lede">Finding small, fast-moving things in busy frames — and knowing exactly what they are.</p>
+            <svg class="tile-art" viewBox="0 0 420 160" width="420" height="160" aria-hidden="true" focusable="false">
+              <path class="art-line" d="M0 122H420M0 156L60 122M420 156L360 122"/>
+              <rect class="art-line" x="1" y="44" width="418" height="48"/>
+              <path class="art-line" d="M144 44V92M284 44V92"/>
+              <circle class="art-mark" cx="56" cy="68" r="10"/>
+              <rect class="art-mark" x="72" y="62" width="34" height="5"/>
+              <rect class="art-mark" x="72" y="71" width="24" height="5"/>
+              <path class="art-mark" d="M188 68l9-9 9 9-9 9z"/>
+              <rect class="art-mark" x="212" y="62" width="30" height="5"/>
+              <rect class="art-mark" x="212" y="71" width="20" height="5"/>
+              <rect class="art-mark" x="304" y="58" width="78" height="8"/>
+              <rect class="art-mark" x="304" y="71" width="52" height="8"/>
+              <rect class="art-box" x="40" y="52" width="74" height="32"/>
+              <rect class="art-tag" x="39" y="35" width="70" height="17"/>
+              <text class="art-tag-text" x="45" y="47.5">logo 0.96</text>
+              <rect class="art-box" x="180" y="54" width="68" height="28"/>
+              <rect class="art-tag" x="179" y="37" width="70" height="17"/>
+              <text class="art-tag-text" x="185" y="49.5">logo 0.91</text>
+              <rect class="art-box" x="298" y="52" width="92" height="32"/>
+              <rect class="art-tag" x="297" y="35" width="70" height="17"/>
+              <text class="art-tag-text" x="303" y="47.5">text 0.88</text>
+            </svg>
+            <ul class="tile-points" role="list">
+              <li>In-house brand-logo detection combining deep learning, OCR and VLMs for 1,000+ sports sponsors</li>
+              <li>Pseudo-labeling with a YOLO + RT-DETR + SAM ensemble</li>
+              <li>SOTA detectors extended with new classes and augmentations</li>
+            </ul>
+          </li>
+
+          <li class="tile tile--video lockable is-video reveal">
+            <span class="det-frame" aria-hidden="true"></span>
+            <p><span class="chip">class: video</span></p>
+            <h3 class="tile-title">Video understanding</h3>
+            <p class="tile-lede">Scene and action recognition for NBA footage — with audio in the loop.</p>
+            <ul class="tile-points" role="list">
+              <li>Scene &amp; action recognition research</li>
+              <li>Audio-aware video processing</li>
+              <li>Team classification model for WNBA jerseys</li>
+            </ul>
+          </li>
+
+          <li class="tile tile--pose lockable is-pose reveal">
+            <span class="det-frame" aria-hidden="true"></span>
+            <div class="tile-top">
+              <div>
+                <p><span class="chip">class: pose</span></p>
+                <h3 class="tile-title">Pose intelligence</h3>
+              </div>
+              <svg class="tile-art" viewBox="0 0 80 110" width="80" height="110" aria-hidden="true" focusable="false">
+                <path class="art-limb" d="M26 32H54L49 62H31Z M26 32L18 52L14 72 M54 32L64 18L70 4 M31 62L27 84L24 104 M49 62L53 84L58 104 M40 20L26 32 M40 20L54 32"/>
+                <circle class="art-kp" cx="40" cy="14" r="5"/>
+                <circle class="art-kp" cx="26" cy="32" r="3.5"/><circle class="art-kp" cx="54" cy="32" r="3.5"/>
+                <circle class="art-kp" cx="18" cy="52" r="3.5"/><circle class="art-kp" cx="64" cy="18" r="3.5"/>
+                <circle class="art-kp" cx="14" cy="72" r="3.5"/><circle class="art-kp" cx="70" cy="4" r="3.5"/>
+                <circle class="art-kp" cx="31" cy="62" r="3.5"/><circle class="art-kp" cx="49" cy="62" r="3.5"/>
+                <circle class="art-kp" cx="27" cy="84" r="3.5"/><circle class="art-kp" cx="53" cy="84" r="3.5"/>
+                <circle class="art-kp" cx="24" cy="104" r="3.5"/><circle class="art-kp" cx="58" cy="104" r="3.5"/>
+              </svg>
+            </div>
+            <p class="tile-lede">Turning skeletons into embeddings you can classify and search.</p>
+            <ul class="tile-points" role="list">
+              <li>Pose estimation &amp; classification</li>
+              <li>Pose search by embedding similarity</li>
+            </ul>
+          </li>
+
+          <li class="tile tile--mlops lockable is-mlops reveal">
+            <span class="det-frame" aria-hidden="true"></span>
+            <p><span class="chip">class: mlops</span></p>
+            <h3 class="tile-title">MLOps &amp; data quality</h3>
+            <p class="tile-lede">The unglamorous half that makes models trustworthy.</p>
+            <ul class="tile-points" role="list">
+              <li>MLOps pipeline built from scratch on MLflow + GCP</li>
+              <li>Automated QA with XGBoost &amp; XAI, lifting data quality by &gt;10%</li>
+              <li>Annotation automated with CVAT</li>
+              <li>Streamlit apps for EDA, features &amp; client demos</li>
+            </ul>
+          </li>
+
+          <li class="tile tile--edge lockable reveal">
+            <span class="det-frame" aria-hidden="true"></span>
+            <p class="tile-hud mono"><span class="live">LIVE</span><span>side projects · edge</span></p>
+            <h3 class="tile-title">Edge AI on NVIDIA Jetson</h3>
+            <p class="tile-lede">Real-time video streaming, object detection and pose estimation running on the device — built for construction-site safety and healthcare.</p>
+            <ul class="tile-points" role="list">
+              <li>Real-time video streaming pipelines</li>
+              <li>On-device detection &amp; pose estimation</li>
+            </ul>
+            <a class="tile-link" href="https://github.com/micmicmak" rel="me noopener">See the code on GitHub →</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================================================== EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container exp-layout">
+        <header class="section-head">
+          <p class="section-index"><b>02</b> Experience</p>
+          <h2 class="section-title" id="experience-heading">From factory floors to frame-by-frame inference.</h2>
+          <p class="exp-note">Computer vision and machine learning since 2022 — built on an engineering foundation from the factory floor.</p>
+        </header>
+
+        <div>
+          <ol class="timeline" role="list">
+            <li class="role reveal">
+              <p class="role-meta mono">
+                <span class="when"><time datetime="2026-04">Apr 2026</time> – <time datetime="2026-07">Jul 2026</time></span>
+                <span>Hong Kong</span>
+              </p>
+              <div>
+                <h3 class="role-org">Helpurr</h3>
+                <p class="role-title">Data Scientist</p>
+                <ul class="role-points">
+                  <li>Enhanced pseudo-labeling with an ensemble of YOLO, RT-DETR and SAM</li>
+                  <li>Improved the detection algorithm by implementing SOTA models with new classes and augmentations</li>
+                  <li>Built an MLOps pipeline from scratch with MLflow and GCP buckets</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="role reveal">
+              <p class="role-meta mono">
+                <span class="when"><time datetime="2022-04">Apr 2022</time> – <time datetime="2025-11">Nov 2025</time></span>
+                <span>Hong Kong</span>
+              </p>
+              <div>
+                <h3 class="role-org">Miro AI <span class="chip chip--outline role-note">acquired by Greenfly</span></h3>
+                <p class="role-title">Data Scientist</p>
+                <ul class="role-points">
+                  <li>Developed an in-house brand-logo detection algorithm (deep learning, OCR, VLM) for 1,000+ sports sponsors</li>
+                  <li>Automated QA with XGBoost and explainable AI, improving data quality by more than 10%</li>
+                  <li>Researched and developed NBA video processing — scene and action recognition, plus audio</li>
+                  <li>Used pose embeddings for pose estimation, classification and pose search</li>
+                  <li>Developed and streamlined the team-classification model for WNBA jerseys</li>
+                  <li>Maintained and optimized Streamlit apps for EDA, feature engineering and external demos</li>
+                  <li>Streamlined and automated the annotation process with CVAT</li>
+                  <li>Built scripts for business needs, collaborating through Git and AWS</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+
+          <div class="era-break reveal">
+            <p class="section-index"><b>↳</b> Before data science</p>
+            <p>Four years in industrial engineering across Hong Kong, mainland China and Vietnam — capacity and layout planning, and leading a continuous-improvement team on the factory floor.</p>
+          </div>
+
+          <ol class="timeline" role="list">
+            <li class="role reveal">
+              <p class="role-meta mono">
+                <span class="when"><time datetime="2017-07">Jul 2017</time> – <time datetime="2021-06">Jun 2021</time></span>
+                <span>HK · CN · VN</span>
+              </p>
+              <div>
+                <h3 class="role-org">Crystal Apparel Ltd. / Zhongshan Yida Apparel Ltd. / Yi Da Viet Nam Ltd.</h3>
+                <p class="role-steps">
+                  <span>Assistant Manager · Jul 2020 – Jun 2021</span>
+                  <span>Technical Associate · Jul 2017 – Jun 2020</span>
+                </p>
+                <ul class="role-points">
+                  <li>Supported general managers on the Smart Production Unit project with capacity and layout planning</li>
+                  <li>Led the Continuous Improvement Centre in Vietnam — a local team of around 20 officers and technicians</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="role role--compact reveal">
+              <p class="role-meta mono">
+                <span class="when"><time datetime="2016-06">Jun 2016</time> – <time datetime="2016-08">Aug 2016</time></span>
+                <span>Kunshan, CN</span>
+              </p>
+              <div>
+                <h3 class="role-org">Sanmina-SCI Systems (Kunshan) Co., Ltd.</h3>
+                <p class="role-title">Engineering Trainee</p>
+              </div>
+            </li>
+
+            <li class="role role--compact reveal">
+              <p class="role-meta mono">
+                <span class="when"><time datetime="2015-08">Aug 2015</time> – <time datetime="2016-12">Dec 2016</time></span>
+                <span>Hong Kong</span>
+              </p>
+              <div>
+                <h3 class="role-org">Nanomechanics and Materiomics Laboratory, CityU</h3>
+                <p class="role-title">Part-time Assistant</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= TOOLKIT -->
+    <section class="section" id="toolkit" aria-labelledby="toolkit-heading">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-index"><b>03</b> Toolkit</p>
+          <h2 class="section-title" id="toolkit-heading">The stack behind the boxes.</h2>
+        </header>
+
+        <div class="toolkit">
+          <section class="tool-group is-vision reveal" aria-labelledby="tk-models">
+            <h3 id="tk-models"><span class="swatch" aria-hidden="true"></span>Models &amp; methods</h3>
+            <ul class="tools" role="list">
+              <li class="tool">YOLO</li><li class="tool">RT-DETR</li><li class="tool">SAM</li>
+              <li class="tool">VLMs</li><li class="tool">OCR</li><li class="tool">XGBoost</li>
+              <li class="tool">Explainable AI</li><li class="tool">Pose embeddings</li>
+            </ul>
+          </section>
+          <section class="tool-group is-mlops reveal" aria-labelledby="tk-mlops">
+            <h3 id="tk-mlops"><span class="swatch" aria-hidden="true"></span>MLOps &amp; tooling</h3>
+            <ul class="tools" role="list">
+              <li class="tool">MLflow</li><li class="tool">Weights &amp; Biases</li><li class="tool">CVAT</li>
+              <li class="tool">Streamlit</li><li class="tool">Git</li>
+            </ul>
+          </section>
+          <section class="tool-group is-edge reveal" aria-labelledby="tk-edge">
+            <h3 id="tk-edge"><span class="swatch" aria-hidden="true"></span>Cloud &amp; edge</h3>
+            <ul class="tools" role="list">
+              <li class="tool">AWS</li><li class="tool">GCP</li><li class="tool">NVIDIA Jetson</li>
+              <li class="tool">Edge computing</li><li class="tool">Real-time video streaming</li>
+            </ul>
+          </section>
+          <section class="tool-group is-pose reveal" aria-labelledby="tk-lang">
+            <h3 id="tk-lang"><span class="swatch" aria-hidden="true"></span>Languages &amp; data</h3>
+            <ul class="tools" role="list">
+              <li class="tool">Python</li><li class="tool">Rust</li><li class="tool">R</li>
+              <li class="tool">SQL</li><li class="tool">NoSQL</li><li class="tool">PySpark</li>
+              <li class="tool">Tableau</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="lang-row reveal" aria-labelledby="tk-spoken">
+          <h3 id="tk-spoken">Spoken</h3>
+          <ul class="langs" role="list">
+            <li>Cantonese <span class="lvl">native</span></li>
+            <li>English <span class="lvl">fluent</span></li>
+            <li>Mandarin <span class="lvl">fluent</span></li>
+            <li>Vietnamese <span class="lvl">conversational</span></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- =========================================================== EDUCATION -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-index"><b>04</b> Education</p>
+          <h2 class="section-title" id="education-heading">Training data.</h2>
+        </header>
+
+        <div class="edu">
+          <div>
+            <article class="degree reveal">
+              <p class="degree-school">The Hong Kong University of Science and Technology</p>
+              <h3 class="degree-name">MSc in Big Data Technology</h3>
+              <p class="degree-meta">
+                <span><time datetime="2021-09">Sep 2021</time> – <time datetime="2022-06">Jun 2022</time></span>
+                <span>CGPA 3.60 / 4.30</span>
+              </p>
+            </article>
+            <article class="degree reveal">
+              <p class="degree-school">City University of Hong Kong</p>
+              <h3 class="degree-name">BEng in Industrial Engineering &amp; Engineering Management</h3>
+              <p class="degree-meta">
+                <span><time datetime="2013-09">Sep 2013</time> – <time datetime="2017-07">Jul 2017</time></span>
+                <span>CGPA 3.60 / 4.30</span>
+              </p>
+            </article>
+          </div>
+
+          <section class="certs reveal" aria-labelledby="certs-heading">
+            <h3 id="certs-heading">Professional certificates</h3>
+            <ul role="list">
+              <li>Google Data Analytics Professional Certificate <time datetime="2021-08">Aug 2021</time></li>
+              <li>IBM Data Science Professional Certificate <time datetime="2021-05">May 2021</time></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-index"><b>05</b> Contact</p>
+          <h2 class="contact-title" id="contact-heading">
+            Got
+            <span class="det">pixels<span class="det-frame" aria-hidden="true"><span class="det-label">opportunity 0.99</span></span></span>
+            that need understanding?
+          </h2>
+        </header>
+
+        <a class="contact-email" href="mailto:mic.mmak95@gmail.com">mic.mmak95@gmail.com</a>
+
+        <div class="contact-links">
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/michael-cwmak/" rel="me noopener">LinkedIn <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          <a class="btn btn--ghost" href="https://github.com/micmicmak" rel="me noopener">GitHub <span class="btn-arrow" aria-hidden="true">↗</span></a>
+        </div>
+
+        <p class="contact-meta mono">Based in Hong Kong · open to data science &amp; computer vision roles</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Michael Mak</p>
+      <p>Hand-built HTML &amp; CSS · hosted on GitHub Pages</p>
+      <p><a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+</body>
+</html>
